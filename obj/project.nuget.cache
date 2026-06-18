@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "cFVRhGsCHAY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\iprav\\RiderProjects\\ProductManagment\\ProductManagment\\ProductManagment.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\iprav\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.9\\microsoft.extensions.dependencyinjection.10.0.9.nupkg.sha512",
+    "C:\\Users\\iprav\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.9\\microsoft.extensions.dependencyinjection.abstractions.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
